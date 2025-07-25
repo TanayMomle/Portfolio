@@ -1,0 +1,75 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Background Image */
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+    color: #ffffff;
+    min-height: 100vh;
+    background-image: url('bg.jpg'); /* Use your image name */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    z-index: 0;
+  }
+  
+  /* Dark overlay for readability */
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+  }
+  
+  /* Navigation */
+  nav {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #ffcc00;
+  }
+  
+  /* Sections */
+  .section {
+    padding: 80px 20px;
+    text-align: center;
+    min-height: 100vh;
+    backdrop-filter: blur(2px);
+  }
+  
+  a {
+    color: #80dfff;
+    text-decoration: underline;
+  }
+  
